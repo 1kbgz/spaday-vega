@@ -31,6 +31,7 @@ def test_chart_serializes_declarative_properties():
     assert node["props"]["options"] == {"Map": {"theme": {"Str": "quartz"}}}
     assert node["props"]["renderer"] == {"Str": "canvas"}
     assert node["props"]["actions"] == {"Bool": True}
+    assert VegaChart.schema is not None
     assert "vega-signal" in VegaChart.schema.events
 
 
