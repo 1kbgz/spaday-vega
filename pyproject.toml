@@ -52,6 +52,7 @@ develop = [
     "hatchling",
     "httpx",
     "mdformat",
+    "mdformat-myst",
     "mdformat-tables>=1",
     "pytest",
     "pytest-cov",
@@ -101,7 +102,7 @@ replace = '"version": "{new_version}"'
 branch = true
 omit = [
     "spaday_vega/example.py",
-    "spaday_vega/tests/integration/",
+    "spaday_vega/tests/integration/*",
 ]
 
 [tool.coverage.report]
